@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eee4ff;
+    margin: 0;
+    padding: 20px;
+}
+
+.card {
+    max-width: 500px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+h1 { 
+    color: #673ab7;
+    text-align: center; 
+    text-transform: uppercase;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 11px;
+    font-weight: 550;
+    /*text-transform: uppercase;  kiv*/
+}
+
+label i {
+    color: #000000;
+    font-size: 1.2em;
+    line-height: 1;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 18px;
+    width: 100%;
+    padding: 10px;
+    background: #673ab7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5b32a3;
+}
+
+a { 
+    display: inline-block;
+    margin-top: 15px; 
+    color: #4f46e5; 
+}
+
+.card.wide { max-width: 1000px; } /*new newn wnnw*/
+
+.search {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+.search select, .search input { width: auto; margin-top: 0; padding: 8px; }
+.search input { flex: 1; }
+.search button { width: auto; margin-top: 0; padding: 8px 16px; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+th {
+    background: #673ab7;
+    color: #fff;
+    padding: 10px;
+    text-align: left;
+}
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.actions { /*edit and delete*/
+    white-space: nowrap;
+}
+.actions form {
+    display: inline;
+    margin: 0;
+}
+.actions a,
+.actions button {
+    display: inline-block;
+    width: auto;
+    margin: 0 4px 0 0;
+    padding: 6px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    background: #673ab7;
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+.actions a:hover,
+.actions button:hover {
+    background: #5b32a3;
+}
+@media (max-width: 600px) {
+    body { padding: 10px; }
+    .card { margin: 15px auto; padding: 18px; }
+    h1 { font-size: 1.5rem; }
+}
