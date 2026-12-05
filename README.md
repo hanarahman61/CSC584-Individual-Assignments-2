@@ -32,12 +32,13 @@ HTML forms, Java Servlet, JavaBean, JDBC and JSP, and follows the MVC concept.
 ## Database
 - Database name: `StudentProfilesDB` (user `app`, password `app`)
 - Table: `Profile` (studentID, name, programme, email, hobbies, introduction)
+- database.sql
 
 
 ## How to Run
 1. In NetBeans, start the server: Services > Databases > Java DB > Start Server.
-2. Create the database `StudentProfilesDB` with user `app` and password `app`.
-3. Connect to it and run 
+2. Create the database `StudentProfilesDB` with user `app` and password `app` following database.sql.
+3. Connect to it and run. 
 4. Open the `PersonalProfile` project in NetBeans, then Clean and Build.
 5. Run the project and open `http://localhost:8080/PersonalProfile/`
 /delete.png)
