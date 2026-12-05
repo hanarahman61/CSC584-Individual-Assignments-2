@@ -1,9 +1,3 @@
-<%-- 
-    Document   : index
-    Created on : Dec 5, 2026, 2:11:58 AM
-    Author     : hana
---%>
-
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
